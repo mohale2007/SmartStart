@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartStart Textiles & Sportswear | Lesotho</title>
+    <meta name="description" content="SmartStart Textiles & Sportswear - Quality textiles and sportswear in Lesotho. Custom orders, team kits, corporate wear, and more." />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet" />
+    <style>
+        /* ─── RESET & BASE ─── */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0f172a;
+            --primary-light: #1e293b;
+            --secondary: #2563eb;
+            --secondary-hover: #1d4ed8;
+            --accent: #f59e0b;
+            --accent-light: #fbbf24;
+            --white: #ffffff;
+            --gray-50: #f8fafc;
+            --gray-100: #f1f5f9;
+            --gray-200: #e2e8f0;
+            --gray-300: #cbd5e1;
+            --gray-400: #94a3b8;
+            --gray-500: #64748b;
+            --gray-600: #475569;
+            --gray-700: #334155;
+            --gray-800: #1e293b;
+            --gray-900: #0f172a;
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+            --shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 12px 48px rgba(0, 0, 0, 0.12);
+            --radius: 12px;
+            --radius-lg: 20px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--gray-700);
+            line-height: 1.7;
+            background: var(--gray-50);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ─── BUTTONS ─── */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: var(--secondary);
+            color: var(--white);
+        }
+        .btn-primary:hover {
+            background: var(--secondary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(37, 99, 235, 0.35);
+        }
+
+        .btn-accent {
+            background: var(--accent);
+            color: var(--gray-900);
+        }
+        .btn-accent:hover {
+            background: var(--accent-light);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(245, 158, 11, 0.35);
+        }
+
+        .btn-lg {
+            padding: 18px 44px;
+            font-size: 1.05rem;
+        }
+
+        .btn-full {
+            width: 100%;
+            justify-content: center;
+        }
+
+        /* ─── NAVBAR ─── */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            padding: 14px 0;
+            transition: var(--transition);
+        }
+
+        .navbar.scrolled {
+            background: rgba(15, 23, 42, 0.98);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 44px;
+            height: 44px;
+            background: var(--secondary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.1rem;
+            color: var(--white);
+            flex-shrink: 0;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+
+        .logo-name {
+            font-weight: 700;
+            font-size: 1.15rem;
+            color: var(--white);
+            letter-spacing: -0.3px;
+        }
+
+        .logo-sub {
+            font-size: 0.65rem;
+            color: rgba(255, 255, 255, 0.5);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 4px;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            color: rgba(255, 255, 255, 0.7);
+            padding: 8px 18px;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .nav-menu a:hover {
+            color: var(--white);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .nav-cta {
+            background: var(--secondary) !important;
+            color: var(--white) !important;
+            padding: 8px 22px !important;
+            border-radius: 50px !important;
+        }
+        .nav-cta:hover {
+            background: var(--secondary-hover) !important;
+            transform: translateY(-1px);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+        }
+        .hamburger span {
+            width: 28px;
+            height: 3px;
+            background: var(--white);
+            border-radius: 3px;
+            transition: var(--transition);
+        }
+
+        /* ─── HERO ─── */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--primary) 0%, #1a2a4a 100%);
+            padding: 140px 0 80px;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse at 20% 50%, rgba(37, 99, 235, 0.12) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 50%, rgba(245, 158, 11, 0.08) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 700px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(37, 99, 235, 0.15);
+            border: 1px solid rgba(37, 99, 235, 0.2);
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            color: var(--accent-light);
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+
+        .hero-title {
+            font-size: 3.8rem;
+            font-weight: 900;
+            color: var(--white);
+            line-height: 1.08;
+            margin-bottom: 20px;
+            letter-spacing: -1.5px;
+        }
+
+        .hero-title span {
+            color: var(--accent);
+        }
+
+        .hero-desc {
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 520px;
+            line-height: 1.8;
+            margin-bottom: 32px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 48px;
+            margin-top: 48px;
+            padding-top: 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .hero-stats .stat-item {
+            text-align: left;
+        }
+        .hero-stats .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--white);
+            display: block;
+        }
+        .hero-stats .stat-label {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        /* ─── SECTION COMMON ─── */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-light {
+            background: var(--white);
+        }
+        .section-gray {
+            background: var(--gray-50);
+        }
+        .section-dark {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 48px;
+        }
+
+        .eyebrow {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--secondary);
+            margin-bottom: 8px;
+        }
+
+        .section-title {
+            font-size: 2.6rem;
+            font-weight: 800;
+            color: var(--gray-900);
+            line-height: 1.15;
+            margin-bottom: 12px;
+        }
+
+        .section-dark .section-title {
+            color: var(--white);
+        }
+
+        .section-subtitle {
+            color: var(--gray-500);
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        .section-dark .section-subtitle {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+        .text-gray {
+            color: var(--gray-500);
+        }
+        .mb-16 {
+            margin-bottom: 16px;
+        }
+        .mb-24 {
+            margin-bottom: 24px;
+        }
+        .mb-32 {
+            margin-bottom: 32px;
+        }
+        .mb-48 {
+            margin-bottom: 48px;
+        }
+
+        /* ─── GRID ─── */
+        .grid {
+            display: grid;
+            gap: 30px;
+        }
+        .grid-2 {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        .grid-3 {
+            grid-template-columns: repeat(3, 1fr);
+        }
+        .grid-4 {
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        /* ─── ABOUT ─── */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image-wrap {
+            position: relative;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+        .about-image-wrap .img-placeholder {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, #1a2a4a, #2a3f6a);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255, 255, 255, 0.3);
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+        .about-float {
+            position: absolute;
+            bottom: 24px;
+            right: 24px;
+            background: var(--secondary);
+            color: var(--white);
+            padding: 16px 24px;
+            border-radius: var(--radius);
+            text-align: center;
+        }
+        .about-float-num {
+            font-size: 1.8rem;
+            font-weight: 800;
+        }
+        .about-float-text {
+            font-size: 0.8rem;
+            opacity: 0.9;
+        }
+
+        .about-content p {
+            color: var(--gray-600);
+            line-height: 1.85;
+            margin-bottom: 16px;
+        }
+
+        /* ─── VALUES ─── */
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+        .value-card {
+            background: var(--white);
+            padding: 28px 32px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            border-left: 4px solid var(--secondary);
+            transition: var(--transition);
+        }
+        .value-card:hover {
+            box-shadow: var(--shadow);
+            transform: translateY(-2px);
+        }
+        .value-card .value-icon {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--secondary);
+            margin-bottom: 4px;
+        }
+        .value-card h4 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin-bottom: 4px;
+        }
+        .value-card p {
+            color: var(--gray-500);
+            font-size: 0.92rem;
+            line-height: 1.6;
+        }
+
+        /* ─── SERVICE CARDS ─── */
+        .service-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 32px 28px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--gray-200);
+            transition: var(--transition);
+        }
+        .service-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-6px);
+            border-color: var(--secondary);
+        }
+        .service-card .icon {
+            font-size: 2.8rem;
+            display: block;
+            margin-bottom: 12px;
+        }
+        .service-card h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin-bottom: 6px;
+        }
+        .service-card p {
+            color: var(--gray-500);
+            font-size: 0.92rem;
+            line-height: 1.6;
+        }
+        .service-card .feature-list {
+            list-style: none;
+            margin-top: 12px;
+            padding: 0;
+        }
+        .service-card .feature-list li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            color: var(--gray-600);
+            padding: 3px 0;
+        }
+        .service-card .feature-list li i {
+            color: var(--secondary);
+            font-size: 0.7rem;
+        }
+
+        /* ─── STATS ─── */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 900;
+            display: block;
+            color: var(--secondary);
+        }
+        .section-dark .stat-number {
+            color: var(--accent);
+        }
+        .stat-label {
+            font-size: 0.95rem;
+            color: var(--gray-500);
+        }
+        .section-dark .stat-label {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* ─── FORMS ─── */
+        .form-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 48px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--gray-200);
+        }
+        .form-card-title {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--gray-900);
+            margin-bottom: 8px;
+        }
+        .form-card-subtitle {
+            color: var(--gray-500);
+            font-size: 0.95rem;
+            margin-bottom: 28px;
+            line-height: 1.6;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group.mb-0 {
+            margin-bottom: 0;
+        }
+        .form-label {
+            display: block;
+            font-weight: 600;
+            font-size: 0.85rem;
+            color: var(--gray-700);
+            margin-bottom: 6px;
+        }
+        .required {
+            color: #ef4444;
+        }
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid var(--gray-200);
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-family: inherit;
+            transition: var(--transition);
+            background: var(--gray-50);
+        }
+        .form-control:focus {
+            outline: none;
+            border-color: var(--secondary);
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+            background: var(--white);
+        }
+        .form-control::placeholder {
+            color: var(--gray-400);
+        }
+        select.form-control {
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%2364758b' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 16px center;
+            padding-right: 40px;
+        }
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+        .form-hint {
+            font-size: 0.8rem;
+            color: var(--gray-400);
+            margin-top: 4px;
+        }
+
+        .alert-info {
+            display: flex;
+            gap: 12px;
+            background: #eff6ff;
+            padding: 16px 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--secondary);
+            color: var(--gray-700);
+            font-size: 0.92rem;
+        }
+        .alert-info i {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            margin-top: 2px;
+        }
+
+        /* ─── FILE UPLOAD ─── */
+        .file-drop {
+            border: 2px dashed var(--gray-300);
+            border-radius: 8px;
+            padding: 32px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+        }
+        .file-drop:hover {
+            border-color: var(--secondary);
+            background: var(--gray-50);
+        }
+        .file-drop input[type="file"] {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            cursor: pointer;
+        }
+        .file-drop .icon {
+            font-size: 2.4rem;
+            display: block;
+            margin-bottom: 8px;
+        }
+        .file-drop .title {
+            font-weight: 600;
+            color: var(--gray-700);
+        }
+        .file-drop .sub {
+            font-size: 0.85rem;
+            color: var(--gray-400);
+        }
+
+        /* ─── CONTACT ─── */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.8fr;
+            gap: 40px;
+        }
+        .contact-info-card {
+            background: var(--primary);
+            color: var(--white);
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            align-self: start;
+        }
+        .contact-info-card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+        .contact-info-card>p {
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 28px;
+            line-height: 1.6;
+        }
+        .contact-item {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+        .contact-item .icon {
+            width: 44px;
+            height: 44px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary);
+            flex-shrink: 0;
+        }
+        .contact-item .label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: rgba(255, 255, 255, 0.4);
+            font-weight: 600;
+        }
+        .contact-item .value {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        .contact-item .value a {
+            color: rgba(255, 255, 255, 0.9);
+        }
+        .social-row {
+            display: flex;
+            gap: 12px;
+            margin-top: 24px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .social-btn {
+            width: 44px;
+            height: 44px;
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255, 255, 255, 0.5);
+            transition: var(--transition);
+        }
+        .social-btn:hover {
+            background: var(--secondary);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* ─── CAREERS BENEFITS ─── */
+        .benefit-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 32px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--gray-200);
+            transition: var(--transition);
+            text-align: center;
+        }
+        .benefit-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+        }
+        .benefit-card .icon {
+            font-size: 2.4rem;
+            color: var(--secondary);
+            margin-bottom: 12px;
+        }
+        .benefit-card h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin-bottom: 6px;
+        }
+        .benefit-card p {
+            color: var(--gray-500);
+            font-size: 0.92rem;
+            line-height: 1.6;
+        }
+
+        /* ─── FOOTER ─── */
+        .footer {
+            background: var(--primary);
+            color: rgba(255, 255, 255, 0.5);
+            padding: 60px 0 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            margin-bottom: 24px;
+        }
+        .footer-desc {
+            max-width: 280px;
+            font-size: 0.9rem;
+            line-height: 1.7;
+            margin-top: 12px;
+        }
+        .footer-head {
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 16px;
+            font-size: 0.95rem;
+        }
+        .footer-links {
+            list-style: none;
+        }
+        .footer-links li {
+            margin-bottom: 8px;
+        }
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 0.9rem;
+            transition: var(--transition);
+        }
+        .footer-links a:hover {
+            color: var(--white);
+        }
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.25);
+        }
+
+        /* ─── WHATSAPP FLOAT ─── */
+        .whatsapp-float {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            z-index: 999;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            transition: var(--transition);
+            text-decoration: none;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.5);
+        }
+
+        /* ─── LOCATION BAR ─── */
+        .location-bar {
+            background: var(--secondary);
+            padding: 24px 0;
+            color: var(--white);
+        }
+        .location-grid {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .location-item {
+            text-align: center;
+        }
+        .location-item h4 {
+            font-size: 1rem;
+            margin-bottom: 4px;
+            opacity: 0.9;
+        }
+        .location-item p {
+            font-size: 0.95rem;
+            opacity: 0.85;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 992px) {
+            .grid-4 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .hero-title {
+                font-size: 2.8rem;
+            }
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+            .location-grid {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: flex;
+            }
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--primary);
+                padding: 20px 24px;
+                gap: 4px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            }
+            .nav-menu.open {
+                display: flex;
+            }
+            .nav-menu a {
+                padding: 12px 16px;
+                width: 100%;
+            }
+
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            .hero-stats {
+                gap: 24px;
+                flex-wrap: wrap;
+            }
+            .hero-stats .stat-number {
+                font-size: 1.5rem;
+            }
+
+            .grid-2,
+            .grid-3,
+            .grid-4 {
+                grid-template-columns: 1fr;
+            }
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+                gap: 8px;
+            }
+
+            .section {
+                padding: 50px 0;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+            .form-card {
+                padding: 24px;
+            }
+            .contact-info-card {
+                padding: 24px;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+            }
+            .hero-actions .btn {
+                width: 100%;
+                justify-content: center;
+            }
+            .about-image-wrap .img-placeholder {
+                height: 240px;
+            }
+            .location-grid {
+                flex-direction: column;
+                gap: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 16px;
+            }
+            .stat-number {
+                font-size: 1.8rem;
+            }
+            .logo-name {
+                font-size: 1rem;
+            }
+            .logo-sub {
+                font-size: 0.55rem;
+            }
+            .logo-icon {
+                width: 36px;
+                height: 36px;
+                font-size: 0.9rem;
+            }
+            .hero-title {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- NAVBAR -->
+    <!-- ════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="logo-icon">SS</div>
+                <div class="logo-text">
+                    <span class="logo-name">SmartStart</span>
+                    <span class="logo-sub">Textiles &amp; Sportswear</span>
+                </div>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#careers">Careers</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- HERO -->
+    <!-- ════════════════════════════════════════ -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i> Proudly Lesotho
+                </div>
+                <h1 class="hero-title">
+                    Quality Uniforms.<br><span>Comfort &amp; Pride,</span><br>Every Day.
+                </h1>
+                <p class="hero-desc">
+                    SmartStart Textiles &amp; Sportswear — your trusted partner for premium school uniforms,
+                    sportswear, and custom-branded apparel. Serving schools with excellence.
+                </p>
+                <div class="hero-actions">
+                    <a href="#services" class="btn btn-primary btn-lg">
+                        <i class="fas fa-th-large"></i> Our Services
+                    </a>
+                    <a href="#contact" class="btn btn-primary btn-lg" style="background:transparent;border:2px solid rgba(255,255,255,0.3);">
+                        <i class="fas fa-envelope"></i> Get In Touch
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Schools Served</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Uniforms Delivered</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfaction Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- LOCATION BAR -->
+    <!-- ════════════════════════════════════════ -->
+    <section class="location-bar">
+        <div class="container">
+            <div class="location-grid">
+                <div class="location-item">
+                    <h4><i class="fas fa-map-marker-alt"></i> Location</h4>
+                    <p>Maseru, Lesotho</p>
+                </div>
+                <div class="location-item">
+                    <h4><i class="fas fa-clock"></i> Working Hours</h4>
+                    <p>Mon – Fri: 08:00 – 17:00</p>
+                </div>
+                <div class="location-item">
+                    <h4><i class="fas fa-phone"></i> Call Us</h4>
+                    <p>+266 6259 7977</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- ABOUT -->
+    <!-- ════════════════════════════════════════ -->
+    <section class="section section-light" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrap">
+                    <div class="img-placeholder">
+                        <span>🏭 SmartStart Manufacturing</span>
+                    </div>
+                    <div class="about-float">
+                        <div class="about-float-num">100%</div>
+                        <div class="about-float-text">Quality Assured</div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="eyebrow">Who We Are</span>
+                    <h2 class="section-title" style="font-size:2.2rem;margin-bottom:16px;">Your Trusted School Uniform Partner</h2>
+                    <p>
+                        Welcome to <strong>SmartStart Textiles &amp; Sportswear</strong>, a proudly Lesotho-based
+                        manufacturer and supplier of high-quality school uniforms. We are dedicated to helping
+                        students look their best while promoting comfort, confidence, and school pride.
+                    </p>
+                    <p>
+                        We specialise in designing, manufacturing, and supplying durable, affordable, and
+                        professionally tailored school uniforms for primary schools, secondary schools, and
+                        educational institutions across Lesotho and the broader Southern African region.
+                    </p>
+                    <p>
+                        Our commitment is to provide uniforms that meet the highest standards of quality,
+                        comfort, and durability — ensuring that students can focus on their education without
+                        compromise.
+                    </p>
+                    <p>
+                        At SmartStart, we understand that a school uniform is more than just clothing — it
+                        represents identity, unity, discipline, and excellence. That is why we work closely
+                        with schools to create uniforms that reflect their values, traditions, and unique
+                        identity.
+                    </p>
+                    <div style="margin-top:24px;display:flex;gap:16px;flex-wrap:wrap;">
+                        <a href="#services" class="btn btn-primary">Our Services</a>
+                        <a href="#contact" class="btn" style="background:transparent;border:2px solid var(--secondary);color:var(--secondary);">Get a Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- MISSION & VALUES -->
+    <!-- ════════════════════════════════════════ -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Our Foundation</span>
+                <h2 class="section-title">Our Mission &amp; Core Values</h2>
+                <p class="section-subtitle">The principles that guide everything we do, from design to delivery.</p>
+            </div>
+            <div class="grid grid-2" style="gap:48px;">
+                <div>
+                    <h3 style="font-size:1.4rem;font-weight:800;color:var(--gray-900);margin-bottom:16px;">Our Mission</h3>
+                    <p style="color:var(--gray-600);line-height:1.85;margin-bottom:16px;">
+                        To become a trusted partner for schools by providing reliable service, exceptional quality,
+                        competitive pricing, and timely delivery. We believe that every student deserves access to
+                        comfortable and well-made uniforms that support their educational journey.
+                    </p>
+                    <p style="color:var(--gray-600);line-height:1.85;margin-bottom:16px;">
+                        Our manufacturing process combines quality materials, skilled craftsmanship, and attention
+                        to detail to deliver uniforms that withstand daily wear while maintaining a professional
+                        appearance.
+                    </p>
+                    <p style="color:var(--gray-600);line-height:1.85;">
+                        We also believe in giving back to our community. By employing local talent and sourcing
+                        materials responsibly, we contribute to the economic growth of Lesotho and the well-being
+                        of our people.
+                    </p>
+                </div>
+                <div>
+                    <h3 style="font-size:1.4rem;font-weight:800;color:var(--gray-900);margin-bottom:16px;">Our Core Values</h3>
+                    <div class="values-grid" style="grid-template-columns:1fr;">
+                        <div class="value-card">
+                            <div class="value-icon">Q</div>
+                            <h4>Quality</h4>
+                            <p>We use premium fabrics and rigorous quality checks to ensure every uniform meets the highest standards.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">C</div>
+                            <h4>Comfort</h4>
+                            <p>Our garments are engineered for all-day comfort, allowing learners to move freely and focus on their education.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">P</div>
+                            <h4>Pride</h4>
+                            <p>A well-made uniform inspires pride in every learner. We design with intention, reflecting each school's identity.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon">E</div>
+                            <h4>Excellence</h4>
+                            <p>From skilled craftsmanship to on-time delivery and attentive customer service, we strive to exceed expectations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- STATS -->
+    <!-- ════════════════════════════════════════ -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow" style="color:var(--accent-light);">Our Impact</span>
+                <h2 class="section-title" style="color:#fff;">SmartStart by the Numbers</h2>
+                <p class="section-subtitle" style="color:rgba(255,255,255,0.6);">A track record built on trust, quality, and consistent delivery.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <div class="stat-label">Schools Served</div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">10K+</span>
+                    <div class="stat-label">Uniforms Delivered</div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">98%</span>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">Fast</span>
+                    <div class="stat-label">Turnaround Times</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- SERVICES -->
+    <!-- ════════════════════════════════════════ -->
+    <section class="section section-light" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">What We Offer</span>
+                <h2 class="section-title">Quality Textile Solutions</h2>
+                <p class="section-subtitle">Explore our full range of products and services designed to meet the needs of schools, teams, and businesses.</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="service-card">
+                    <span class="icon">🎒</span>
+                    <h3>School Uniforms</h3>
+                    <p>Durable, comfortable, and professionally tailored uniforms for primary and secondary schools. Custom designs and colours available.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Custom designs &amp; colours</li>
+                        <li><i class="fas fa-check-circle"></i> Premium quality fabrics</li>
+                        <li><i class="fas fa-check-circle"></i> Bulk supply &amp; sizing</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <span class="icon">⚽</span>
+                    <h3>PE &amp; Sportswear</h3>
+                    <p>High-performance sportswear designed for comfort, breathability, and durability. Perfect for physical education and sports teams.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Lightweight, breathable fabrics</li>
+                        <li><i class="fas fa-check-circle"></i> Team kits &amp; individual items</li>
+                        <li><i class="fas fa-check-circle"></i> Custom logos &amp; numbers</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <span class="icon">🧥</span>
+                    <h3>Blazers &amp; Jerseys</h3>
+                    <p>Sophisticated blazers and stylish jerseys for formal occasions, awards ceremonies, and special events.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Premium wool &amp; polyester blends</li>
+                        <li><i class="fas fa-check-circle"></i> School crests &amp; embroidery</li>
+                        <li><i class="fas fa-check-circle"></i> Full customisation available</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <span class="icon">🏷️</span>
+                    <h3>Custom Branding</h3>
+                    <p>Embroidery, screen printing, and heat transfer services for school logos, team names, and corporate branding.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Embroidery &amp; screen printing</li>
+                        <li><i class="fas fa-check-circle"></i> Heat transfer &amp; vinyl</li>
+                        <li><i class="fas fa-check-circle"></i> Small or large orders</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <span class="icon">👔</span>
+                    <h3>Corporate Wear</h3>
+                    <p>Professional branded apparel for businesses, including shirts, jackets, caps, and workwear. Elevate your brand identity.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Company logo placement</li>
+                        <li><i class="fas fa-check-circle"></i> Uniforms for all departments</li>
+                        <li><i class="fas fa-check-circle"></i> Bulk corporate orders</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <span class="icon">📦</span>
+                    <h3>Bulk Manufacturing</h3>
+                    <p>Large-scale manufacturing and supply of textiles for schools, retailers, and institutions. Competitive pricing and reliable delivery.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check-circle"></i> Wholesale pricing</li>
+                        <li><i class="fas fa-check-circle"></i> Guaranteed quality control</li>
+                        <li><i class="fas fa-check-circle"></i> On-time delivery</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- CAREERS -->
+    <!-- ════════════════════════════════════════ -->
+    <section class="section" id="careers">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Join Us</span>
+                <h2 class="section-title">A Place to Grow Your Career</h2>
+                <p class="section-subtitle">We invest in our people, foster a culture of excellence, and create opportunities for growth at every level.</p>
+            </div>
+
+            <div class="grid grid-3" style="margin-bottom:48px;">
+                <div class="benefit-card">
+                    <div class="icon"><i class="fas fa-users"></i></div>
+                    <h3>Collaborative Culture</h3>
+                    <p>Work alongside a skilled, passionate team where every voice matters. We value teamwork, creativity, and a positive work environment.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Growth Opportunities</h3>
+                    <p>We are a growing company with room for advancement. We invest in training, skills development, and career progression.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="icon"><i class="fas fa-heart"></i></div>
+                    <h3>Meaningful Work</h3>
+                    <p>Every garment we produce contributes to a learner's sense of pride and belonging. Be part of work that truly makes a difference.</p>
+                </div>
+            </div>
+
+            <div style="max-width:820px;margin:0 auto;">
+                <div class="form-card">
+                    <h2 class="form-card-title">Submit Your Application</h2>
+                    <p class="form-card-subtitle">
+                        Fill in the form below and attach your CV. Our HR team reviews all applications and will be in touch if your profile matches our current or upcoming openings.
+                    </p>
+
+                    <div class="alert-info mb-32">
+                        <i class="fas fa-info-circle"></i>
+                        <span>All fields marked <strong>*</strong> are required. CV uploads must be PDF or Word format (max 8 MB).</span>
+                    </div>
+
+                    <!-- ═══ CAREERS FORM — ACCESS KEY IS NOW FIXED! ═══ -->
+                    <form action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data">
+                        <input type="hidden" name="access_key" value="1fd141d2-11eb-4cff-8ddd-fe6110bd1872">
+                        <input type="hidden" name="subject" value="New Job Application - SmartStart Textiles">
+                        <input type="hidden" name="redirect" value="https://web3forms.com/success">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="first-name">First Name <span class="required">*</span></label>
+                                <input class="form-control" type="text" id="first-name" name="first_name" placeholder="e.g. Nomvula" required />
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="last-name">Last Name <span class="required">*</span></label>
+                                <input class="form-control" type="text" id="last-name" name="last_name" placeholder="e.g. Dlamini" required />
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="c-email">Email Address <span class="required">*</span></label>
+                                <input class="form-control" type="email" id="c-email" name="email" placeholder="you@example.com" required />
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Phone Number <span class="required">*</span></label>
+                                <input class="form-control" type="tel" id="phone" name="phone" placeholder="+266 5XXX XXXX" required />
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="position">Position Applying For <span class="required">*</span></label>
+                            <select class="form-control" id="position" name="position" required>
+                                <option value="" disabled selected>— Select a position —</option>
+                                <option value="Sewing Machine Operator">Sewing Machine Operator</option>
+                                <option value="Garment Machinist">Garment Machinist</option>
+                                <option value="Tailor / Seamstress">Tailor / Seamstress</option>
+                                <option value="Pattern Maker / Grader">Pattern Maker / Grader</option>
+                                <option value="Quality Control Inspector">Quality Control Inspector</option>
+                                <option value="Production Supervisor">Production Supervisor</option>
+                                <option value="Production Assistant">Production Assistant</option>
+                                <option value="Cutter (Fabric)">Cutter (Fabric)</option>
+                                <option value="Embroidery / Branding Operator">Embroidery / Branding Operator</option>
+                                <option value="Warehouse / Logistics Coordinator">Warehouse / Logistics Coordinator</option>
+                                <option value="Sales Representative">Sales Representative</option>
+                                <option value="Customer Service Representative">Customer Service Representative</option>
+                                <option value="Administrative Assistant">Administrative Assistant</option>
+                                <option value="Accounting / Finance Clerk">Accounting / Finance Clerk</option>
+                                <option value="Human Resources Assistant">Human Resources Assistant</option>
+                                <option value="Marketing &amp; Communications">Marketing &amp; Communications</option>
+                                <option value="General Worker / Labourer">General Worker / Labourer</option>
+                                <option value="Other / General Application">Other / General Application</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="education">Highest Level of Education <span class="required">*</span></label>
+                            <select class="form-control" id="education" name="highest_education" required>
+                                <option value="" disabled selected>— Select your qualification —</option>
+                                <option value="Matric / Grade 12">Matric / Grade 12</option>
+                                <option value="COSC">COSC (Cambridge Overseas School Certificate)</option>
+                                <option value="LGCSE">LGCSE (Lesotho General Certificate of Secondary Education)</option>
+                                <option value="IB Diploma">IB (International Baccalaureate) Diploma</option>
+                                <option value="Certificate (NQF 5)">Certificate (NQF 5)</option>
+                                <option value="Higher Certificate (NQF 5)">Higher Certificate (NQF 5)</option>
+                                <option value="Advanced Certificate (NQF 6)">Advanced Certificate (NQF 6)</option>
+                                <option value="Diploma (NQF 6)">Diploma (NQF 6)</option>
+                                <option value="Advanced Diploma (NQF 7)">Advanced Diploma (NQF 7)</option>
+                                <option value="Bachelor's Degree (NQF 7)">Bachelor's Degree (NQF 7)</option>
+                                <option value="Postgraduate Certificate (NQF 8)">Postgraduate Certificate (NQF 8)</option>
+                                <option value="Honours Degree (NQF 8)">Honours Degree (NQF 8)</option>
+                                <option value="Master's Degree (NQF 9)">Master's Degree (NQF 9)</option>
+                                <option value="Doctoral Degree / PhD (NQF 10)">Doctoral Degree / PhD (NQF 10)</option>
+                                <option value="Trade / Artisan Qualification">Trade / Artisan Qualification</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="experience">Work Experience <span class="required">*</span></label>
+                            <textarea class="form-control" id="experience" name="work_experience" placeholder="Please describe your relevant work experience, including employers, roles, and duration..." rows="5" required></textarea>
+                            <div class="form-hint">Include job titles, companies, and years worked. Mention any skills in sewing, garment production, or related areas.</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="motivation">Why do you want to join SmartStart?</label>
+                            <textarea class="form-control" id="motivation" name="motivation" placeholder="Tell us about yourself, your passion, and why you'd be a great fit for our team..." rows="4"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="cv-file">Upload Your CV <span class="required">*</span></label>
+                            <div class="file-drop">
+                                <input type="file" id="cv-file" name="cv" accept=".pdf,.doc,.docx" required />
+                                <span class="icon">📎</span>
+                                <div class="title">Drop your CV here or click to browse</div>
+                                <div class="sub">PDF, DOC, or DOCX — max 8 MB</div>
+                                <div id="file-name" style="margin-top:8px;font-weight:600;color:var(--secondary);"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-group mb-0">
+                            <button type="submit" class="btn btn-primary btn-lg btn-full">
+                                <i class="fas fa-paper-plane"></i> Submit Application
+                            </button>
+                            <p class="form-hint mt-8 text-center" style="color:var(--gray-500);">
+                                By submitting, you consent to SmartStart storing and processing your personal information for recruitment purposes.
+                            </p>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- CONTACT -->
+    <!-- ════════════════════════════════════════ -->
+    <section class="section section-light" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Get In Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Have a question, need a quote, or want to discuss a bulk order? We'd love to hear from you.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info-card">
+                    <h2>Contact Information</h2>
+                    <p>Reach out to us through any of the channels below. We're available Monday–Friday during business hours.</p>
+
+                    <div class="contact-item">
+                        <div class="icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <div class="label">Email</div>
+                            <div class="value"><a href="mailto:smartsportswear43@gmail.com">smartsportswear43@gmail.com</a></div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <div class="label">Phone</div>
+                            <div class="value">+266 6259 7977</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <div class="label">Business Hours</div>
+                            <div class="value">Monday – Friday: 08:00 – 17:00</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <div class="label">Location</div>
+                            <div class="value">Maseru, Lesotho</div>
+                        </div>
+                    </div>
+
+                    <div class="social-row">
+                        <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="form-card">
+                    <h2 class="form-card-title">Send Us a Message</h2>
+                    <p class="form-card-subtitle">
+                        Complete the form below and your message will be sent directly to our team. We'll get back to you as soon as possible.
+                    </p>
+
+                    <!-- ═══ CONTACT FORM — HAS THE REAL ACCESS KEY ═══ -->
+                    <form action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="1fd141d2-11eb-4cff-8ddd-fe6110bd1872">
+                        <input type="hidden" name="subject" value="New Enquiry from SmartStart Textiles Website">
+                        <input type="hidden" name="redirect" value="https://web3forms.com/success">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="full-name">Full Name <span class="required">*</span></label>
+                                <input class="form-control" type="text" id="full-name" name="name" placeholder="Your full name" required />
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email Address <span class="required">*</span></label>
+                                <input class="form-control" type="email" id="email" name="email" placeholder="you@example.com" required />
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Phone Number</label>
+                                <input class="form-control" type="tel" id="phone" name="phone" placeholder="+266 5XXX XXXX" />
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="inquiry">Type of Inquiry</label>
+                                <select class="form-control" id="inquiry" name="inquiry_type">
+                                    <option value="" disabled selected>— Select inquiry type —</option>
+                                    <option value="Uniform Quote / Order">Uniform Quote / Order</option>
+                                    <option value="Sportswear Order">Sportswear Order</option>
+                                    <option value="Custom Branding">Custom Branding</option>
+                                    <option value="Bulk Supply">Bulk Supply</option>
+                                    <option value="Alterations">Alterations</option>
+                                    <option value="General Inquiry">General Inquiry</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="organisation">School / Organisation Name</label>
+                            <input class="form-control" type="text" id="organisation" name="organisation" placeholder="Name of your school or institution (if applicable)" />
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="message">Message <span class="required">*</span></label>
+                            <textarea class="form-control" id="message" name="message" rows="6" placeholder="Tell us about your order requirements, quantity needed, colours, sizes, or any other details..." required></textarea>
+                        </div>
+
+                        <div class="form-group mb-0">
+                            <button type="submit" class="btn btn-primary btn-lg btn-full">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                            <p class="form-hint mt-8 text-center" style="color:var(--gray-500);">
+                                Your message is sent securely. We typically respond within one business day.
+                            </p>
+                        </div>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- FOOTER -->
+    <!-- ════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="nav-logo" style="margin-bottom:0;cursor:default;">
+                        <div class="logo-icon">SS</div>
+                        <div class="logo-text">
+                            <span class="logo-name">SmartStart</span>
+                            <span class="logo-sub">Textiles &amp; Sportswear</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">Quality. Comfort. Pride. Excellence. — Your trusted school uniform manufacturer and supplier in Lesotho.</p>
+                </div>
+                <div>
+                    <div class="footer-head">Navigate</div>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-head">Services</div>
+                    <ul class="footer-links">
+                        <li><a href="#services">School Uniforms</a></li>
+                        <li><a href="#services">PE &amp; Sportswear</a></li>
+                        <li><a href="#services">Blazers &amp; Jerseys</a></li>
+                        <li><a href="#services">Custom Branding</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-head">Contact</div>
+                    <ul class="footer-links">
+                        <li><a href="mailto:smartsportswear43@gmail.com">smartsportswear43@gmail.com</a></li>
+                        <li><a href="#contact">Send a Message</a></li>
+                        <li><a href="#careers">Work With Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 SmartStart Textiles &amp; Sportswear. All rights reserved.</span>
+                <span>Quality &bull; Comfort &bull; Pride &bull; Excellence</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- WHATSAPP FLOAT -->
+    <!-- ════════════════════════════════════════ -->
+    <a class="whatsapp-float" href="https://wa.me/26662597977" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ════════════════════════════════════════ -->
+    <!-- JAVASCRIPT -->
+    <!-- ════════════════════════════════════════ -->
+    <script>
+        // ─── HAMBURGER MENU ───
+        document.getElementById('hamburger').addEventListener('click', function() {
+            document.getElementById('navMenu').classList.toggle('open');
+        });
+
+        // ─── CLOSE MENU ON LINK CLICK ───
+        document.querySelectorAll('.nav-menu a').forEach(function(link) {
+            link.addEventListener('click', function() {
+                document.getElementById('navMenu').classList.remove('open');
+            });
+        });
+
+        // ─── NAVBAR SCROLL EFFECT ───
+        window.addEventListener('scroll', function() {
+            var navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ─── FILE UPLOAD: show filename ───
+        document.querySelectorAll('.file-drop input[type="file"]').forEach(function(input) {
+            input.addEventListener('change', function(e) {
+                var fileName = e.target.files[0] ? e.target.files[0].name : 'No file chosen';
+                var display = this.closest('.file-drop').querySelector('#file-name');
+                if (display) {
+                    display.textContent = fileName;
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
